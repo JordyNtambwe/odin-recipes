@@ -1,0 +1,3 @@
+# Odin Recipes
+
+This project is called Odin Recipes, and this is the first project created through my journey across The Odin Project's curriculum. This project will a basic recipe website and it will include HTML knowledge learned up until this stage such as implementing different texts, implementing ordered and unordered lists, implementing images to the different pages relative to the website, and linking the homepage to the different pages on the website.
